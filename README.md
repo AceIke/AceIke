@@ -1,4 +1,5 @@
 ## Hi there 👋 Sylas right here,how you doing.
+  <img width="1280" height="720" alt="sylas" src="https://github.com/user-attachments/assets/31840f93-5e1f-40f4-89af-f39919d50a73" />
 <img width="2614" height="1401" alt="赛博朋克风格GitHub个人介绍图" src="https://github.com/user-attachments/assets/24511027-0d26-4c15-97b7-b1c4c13bd353" />
 
 
